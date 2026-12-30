@@ -1,0 +1,78 @@
+*{box-sizing:border-box}
+:root{--pine:#102e2a;--gold:#edca81;--paper:#f6f4ed;scroll-padding-top:130px}
+body{margin:0;font:15px/1.65 Inter,Arial,sans-serif;color:var(--pine)}
+a{color:inherit;text-underline-offset:4px}
+.wrap,nav{width:min(90%,1160px);margin:auto}
+header{position:sticky;top:0;background:white;z-index:4;box-shadow:0 2px 12px #102e2a12}
+.strip{text-align:center;padding:8px;background:var(--pine);color:white;font-size:13px}
+.strip a{color:var(--gold);margin-left:18px;white-space:nowrap}
+nav,nav div,.stats,.fig,.line,figcaption{display:flex;align-items:center;justify-content:space-between;gap:20px}
+nav{height:74px;font-size:14px}
+nav a,.btn,.fixed a{text-decoration:none;font-weight:600}
+nav a:hover{color:#92722e}
+.brand,h1,h2,.stats b,output{font:500 clamp(32px,4vw,53px)/1.13 'Playfair Display',Georgia,serif;margin:12px 0 24px}
+.brand{font-size:25px;margin:0}
+section{padding-block:70px}
+.hero,.panel,footer{background:var(--pine);color:#fff}
+.hero{background:radial-gradient(ellipse at 76% 32%,#295448,var(--pine) 63%)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.hero .split{grid-template-columns:44% 51%;gap:5%}
+small{font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:#88651d}
+.hero small,.panel small,em,output{color:var(--gold);font-style:normal}
+h1{font-size:clamp(52px,5.15vw,73px);letter-spacing:-.04em;margin-top:20px}
+figure{margin:0;min-width:0}
+img{width:100%;display:block;border-radius:14px}
+.hero img{aspect-ratio:1.32;object-fit:cover;object-position:50%}
+figcaption,.note,footer{font-size:12px;opacity:.88}
+figcaption{margin-top:12px;gap:6px;flex-wrap:wrap}
+.fig{justify-content:start;gap:9%;margin:26px 0;font-size:13px}
+strong{display:block;font-size:22px}
+.btn,button,.fixed a{cursor:pointer;border:none;border-radius:7px;background:var(--gold);padding:14px 18px;display:inline-block;color:#112d28;font:600 14px Inter,Arial;margin:5px 0}
+.hero .guide{background:transparent;border:1px solid #ffffff80;color:white}
+button:hover,.btn:hover{filter:brightness(1.09)}
+.stats{padding:32px 0;text-align:center;border-bottom:1px solid #dadfd8}
+.stats div{flex:1;font-size:13px}
+.stats b{display:block;font-size:30px;margin:0 0 6px}
+.soft{background:var(--paper)}
+table{border-collapse:collapse;text-align:left;width:100%;margin-top:28px}
+th{background:var(--pine);color:white}
+td,th,details,.line,.docs a{padding:15px;border-bottom:1px solid #ced8d0}
+td:nth-child(4){font-weight:bold}
+.line,details{padding-inline:0}
+summary{cursor:pointer;font-weight:600}
+.panel,dialog{padding:clamp(22px,4vw,48px);border-radius:16px}
+.panel button{display:block;width:100%;margin:12px 0}
+.panel h2{font-size:36px}
+label:not([hidden]){display:block;margin:11px 0;font-size:14px}
+select,input:not([type=checkbox]){width:100%;padding:12px;font-size:16px;color:inherit;border:1px solid #b7c4bf;background:#fff;border-radius:6px;margin-top:4px}
+input[type=checkbox]{accent-color:var(--pine);width:16px;height:16px}
+output{display:block}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
+.docs a{background:white;text-decoration:none}
+footer{padding:44px 0 90px;opacity:1;overflow-wrap:anywhere}
+.fixed{position:fixed;right:14px;bottom:9px;display:flex;gap:4px}
+.fixed a{background:#107643;color:white;box-shadow:0 2px 10px #0002;padding:10px 14px}
+.fixed a+a{background:#172739}
+dialog{border:none;color:var(--pine);width:min(94%,465px);max-height:92dvh}
+dialog::backdrop{background:#0b1e1bc9}
+dialog h2{font-size:29px}
+dialog a:not([hidden]){display:block;margin-top:14px}
+#close{position:absolute;right:10px;top:5px;background:none;font-size:25px}
+#send{width:100%}
+@media(max-width:850px){
+nav div{display:none}
+.split,.hero .split{grid-template-columns:100%;gap:28px}
+.hero img{aspect-ratio:auto}
+section{padding-block:40px}
+.stats,.docs{display:grid;grid-template-columns:1fr 1fr}
+nav{height:60px;font-size:12px;gap:5px}
+.brand{font-size:20px}
+.strip{font-size:11px}
+.strip a{margin-left:5px}
+td,th{padding:10px 4px;font-size:clamp(10px,2.9vw,14px)}
+.docs{font-size:13px;gap:8px}
+h1{font-size:clamp(41px,11vw,66px)}
+strong{font-size:19px}
+.btn,button{font-size:13px;padding:14px 10px}
+.fig{gap:6%}
+}
